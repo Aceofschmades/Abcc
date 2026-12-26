@@ -1,0 +1,17 @@
+name: CydiaGlass
+options:
+  bundleIdPrefix: com.example
+targets:
+  CydiaGlass:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources: [Sources]
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
+    settings:
+      base:
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
